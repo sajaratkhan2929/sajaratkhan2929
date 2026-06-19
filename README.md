@@ -3,7 +3,7 @@
 
 •	A dedicated Computer Science & Engineering (CSE) student
 
-•	💻Expertise in Java and C
+•	💻Interested in Java 
 
 •	⭐Strong interest in Machine Learning and web technologies
 
