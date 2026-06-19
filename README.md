@@ -31,7 +31,6 @@
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=sajaratkhan2929&limit=5&theme=material-palenight&combine_all_yearly_contributions=true)
 
----
-[![](https://visitcount.itsvg.in/api?id=sajaratkhan2929&icon=0&color=2)](https://visitcount.itsvg.in)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
