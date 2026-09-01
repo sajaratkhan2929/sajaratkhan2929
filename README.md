@@ -1,9 +1,7 @@
 <p align="center">
-  <img src="./Banner.png" alt="" width="100%">
+  <img src="./Banner.png" alt="" width="660%">
 </p>
 ## Hi there 👋
-•	I am Rumman Shajarat
-
 •	A dedicated Computer Science & Engineering (CSE) student
 
 •	⭐Strong interest in Machine Learning and web technologies
