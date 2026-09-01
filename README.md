@@ -1,4 +1,7 @@
 ## Hi there 👋
+<p align="center">
+  <img src="./banner.png" alt="Rumman Shajarat GitHub Banner" width="100%">
+</p>
 •	I am Rumman Shajarat
 
 •	A dedicated Computer Science & Engineering (CSE) student
@@ -19,13 +22,6 @@
 ![](https://github-readme-stats.vercel.app/api?username=sajaratkhan2929&theme=catppuccin_mocha&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=sajaratkhan2929&theme=catppuccin_mocha&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=sajaratkhan2929&theme=catppuccin_mocha&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
-
-
-
-
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
