@@ -1,7 +1,7 @@
-## Hi there 👋
 <p align="center">
-  <img src="./banner.png" alt="Rumman Shajarat GitHub Banner" width="100%">
+  <img src="./Banner.png" alt="" width="100%">
 </p>
+## Hi there 👋
 •	I am Rumman Shajarat
 
 •	A dedicated Computer Science & Engineering (CSE) student
